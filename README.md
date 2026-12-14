@@ -80,3 +80,11 @@ Git LFS files.
   The SuíSiann human recordings in `rocling2026/audio_human/` and `stone/audio/` are CC BY-SA 4.0.
   The STONE demo shows no SuíSiann transcripts, since their license permits speech-synthesis use
   only.
+
+## Analytics
+
+Page views go to GoatCounter (no cookies), site `guoyukai-pages`
+(<https://guoyukai-pages.goatcounter.com>), shared with the rest of
+`guoyukai-samuel.github.io`. Paper links carry `data-goatcounter-click`
+(`paper-stone`, `paper-rocling`); on the home page this comes from the `track`
+field of each link in the project list. GoatCounter ignores visits from localhost.

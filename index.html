@@ -107,7 +107,7 @@
         summary: "Bootstrapping Taiwanese text and speech corpora with off-the-shelf LLMs and TTS: the best LLMs translate between Mandarin and Taiwanese near dictionary-reference quality, and Tâi-lô is indispensable for speech synthesis.",
         links: [
           { label: "Demo", href: "rocling2026/", arrow: "→" },
-          { label: "Paper (PDF)", href: "https://aclanthology.org/2026.rocling-main.10.pdf", arrow: "→" }
+          { label: "Paper (PDF)", href: "https://aclanthology.org/2026.rocling-main.10.pdf", arrow: "→", track: "paper-rocling", trackTitle: "ROCLING paper PDF (Taigi home)" }
         ],
         // Official ACL Anthology BibTeX; keep in sync with rocling2026/index.html.
         bibtex: [
@@ -139,7 +139,7 @@
         summary: "Soft-label tone classification for Taiwanese Hokkien on self-supervised speech models with CTC-guided alignment: all backbones reach an in-distribution tone error rate below 3% after fine-tuning, and soft labels give confidence scores that accommodate natural tone ambiguity.",
         links: [
           { label: "Demo", href: "stone/", arrow: "→" },
-          { label: "Paper (PDF)", href: "stone/paper.pdf", arrow: "→" }
+          { label: "Paper (PDF)", href: "stone/paper.pdf", arrow: "→", track: "paper-stone", trackTitle: "STONE paper PDF (Taigi home)" }
         ],
         // Keep in sync with the BibTeX on stone/index.html.
         bibtex: [
@@ -235,6 +235,7 @@
           a.className = "arrow-link";
           a.href = l.href;
           a.textContent = l.label;
+          if (l.track) { a.setAttribute("data-goatcounter-click", l.track); a.setAttribute("data-goatcounter-title", l.trackTitle || l.label); }
           a.appendChild(document.createTextNode(" "));
           var arr = document.createElement("span");
           arr.className = "arr";
@@ -251,5 +252,7 @@
       });
     })();
   </script>
+  <!-- GoatCounter: privacy-friendly analytics (no cookies). Site: guoyukai-pages (shared with the rest of guoyukai-samuel.github.io) -->
+  <script data-goatcounter="https://guoyukai-pages.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
