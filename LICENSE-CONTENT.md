@@ -6,7 +6,7 @@ This repository mixes code and content from different sources, each under its ow
 |---|---|---|
 | Website code (HTML, CSS, JavaScript) | `index.html`, `rocling2026/index.html`, `stone/index.html`, `assets/` | [MIT License](LICENSE) |
 | Paper PDF (ROCLING 2026) | `rocling2026/paper.pdf` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
-| Paper PDF (STONE, ISCSLP 2026) | `stone/paper.pdf` | © the authors, all rights reserved (see below) |
+| Paper PDF (STONE, ISCSLP 2026) | `stone/paper.pdf` | © 2026 IEEE (see below) |
 | Synthetic audio | `rocling2026/audio/` | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Rating data (aggregated scores) | `rocling2026/data.json` (score fields) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Sentence texts (Han-ji, Tâi-lô) | `rocling2026/data.json` (`hanji`, `tailo`) | SuíSiann Dataset text terms (see below) |
@@ -25,9 +25,18 @@ Creative Commons Attribution 4.0 International License to materials from 2016 on
 under CC BY 4.0.
 
 `stone/paper.pdf` is the authors' version of *STONE: Soft-Label Tone Classification for Taiwanese
-Hokkien via CTC-Guided Contrastive Prototypes on Self-Supervised Models* (ISCSLP 2026). It is
-posted here for reading;
-copyright remains with the authors and no license is granted beyond that.
+Hokkien via CTC-Guided Contrastive Prototypes on Self-Supervised Models* (ISCSLP 2026). Copyright
+was transferred to IEEE in December 2026, and the authors post their version here as the IEEE
+copyright form allows, with this notice on its first page:
+
+> © 2026 IEEE. Personal use of this material is permitted. Permission from IEEE must be obtained
+> for all other uses, in any current or future media, including reprinting/republishing this
+> material for advertising or promotional purposes, creating new collective works, for resale or
+> redistribution to servers or lists, or reuse of any copyrighted component of this work in other
+> works.
+
+Once the paper is in IEEE Xplore, add the full citation and a link to its abstract page (or DOI)
+to the PDF and the demo page. Never post the IEEE-published version.
 
 ## Sentence texts
 

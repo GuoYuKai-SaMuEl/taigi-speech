@@ -75,7 +75,7 @@ Git LFS files.
 
 - Code: [MIT License](LICENSE).
 - Content: the ROCLING 2026 paper PDF, synthetic audio, rating data, and STONE tone predictions are
-  CC BY 4.0; the STONE paper PDF is © the authors, all rights reserved; sentence texts follow the
+  CC BY 4.0; the STONE paper PDF is © 2026 IEEE; sentence texts follow the
   SuíSiann text terms. See [LICENSE-CONTENT.md](LICENSE-CONTENT.md).
   The SuíSiann human recordings in `rocling2026/audio_human/` and `stone/audio/` are CC BY-SA 4.0.
   The STONE demo shows no SuíSiann transcripts, since their license permits speech-synthesis use
